@@ -625,7 +625,7 @@ Nous y ajouterons comme précédemment la méthode facultative suivante :
         f.defile()
         5
         ```        
-
+<!--
 ## 4 Implémentation d'une file avec deux  ?!
 
 Comment créer une file avec 2 piles ?  
@@ -644,7 +644,7 @@ L'idée est la suivante : on crée une pile d'entrée et une pile de sortie.
 
 
 !!! exercice "Exercice 6"
-    :wrinting_hand: Créer une file avec deux piles.
+    :writing_hand: Créer une file avec deux piles.
 
     Lien vers l'activité noté : [TNSI_T2_exercice_6](https://capytale2.ac-paris.fr/web/c/3686-13159625/mln){: target="_blank"}
 
