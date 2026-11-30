@@ -6,8 +6,7 @@ Fiche 📜 entrainement autonomie : [Fiche liste exercices python](../entraineme
 !!! tip "Thème en cours d'étude :"
     - [Vocabulaire pour la POO :heart:](Theme_1_POO/sommaire.md)
     - [Projet n°1 - Balatro](Theme_1_POO/projet_1.md)
-    - [Type bac POO](Theme_1_POO/type_bac.md) &rarr; Exercice 8 à faire
-    - [Thème 2 - cours](Theme_2_Piles_Files/cours.md)
+    - [TNSI_2.1_TD_piles_files](https://capytale2.ac-paris.fr/web/c/0fd7-12503545/mln){:target ="_blank"}
     
     
 ___

@@ -638,6 +638,7 @@ L'idée est la suivante : on crée une pile d'entrée et une pile de sortie.
 - si celle-ci est vide, on dépile entièrement la pile d'entrée dans la pile de sortie.
 -->
 
+<!--
 <center>
 <gif-player src="../data/2piles1file.gif" speed="1" play></gif-player>
 </center>
@@ -647,7 +648,7 @@ L'idée est la suivante : on crée une pile d'entrée et une pile de sortie.
     :writing_hand: Créer une file avec deux piles.
 
     Lien vers l'activité noté : [TNSI_T2_exercice_6](https://capytale2.ac-paris.fr/web/c/3686-13159625/mln){: target="_blank"}
-
+>
 <!--
     ??? success "Correction"
         ```python linenums='1'
@@ -687,4 +688,5 @@ L'idée est la suivante : on crée une pile d'entrée et une pile de sortie.
         >>> f.defile()
         5
         ```
--->
+--> 
+
