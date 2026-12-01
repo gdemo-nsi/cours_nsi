@@ -31,7 +31,7 @@ Score : 2 / 3
 ```
 ## <font color="teal">**Mode de rendu**</font>
 - :writing_hand: Créer un fichier `mini_projet_prenom_nom.py` sur l'IDE de votre choix (Thonny, VS code, QPython, Basthon, etc.)
-- :writing_hand: Une fois complété, déposer votre fichier sur **mon casier numérique** (Pronote) avant le : [date à préciser]
+- :writing_hand: Une fois complété, déposer votre fichier sur **mon casier numérique** sur Pronote *"1NSI - Dépot capture d'écran terminus"* avant le : [date à préciser]
 - L'utilisation de l'IA est interdite &rarr; 0/5
 ## <font color="teal">**Barème**</font>
 

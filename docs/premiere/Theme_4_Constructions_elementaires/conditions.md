@@ -1,4 +1,4 @@
-# 1.2 Instruction conditionnelle if
+# 4.1 Instruction conditionnelle if
 
 !!! tip "Les conditions en python (If)"
     L'instruction conditionnelle `if` permet de soumettre l'exécution d'instructions à une condition donnée.  

@@ -4,9 +4,9 @@ Progression annuel : [Thèmes de l'année](progression_term.md)
 Fiche 📜 entrainement autonomie : [Fiche liste exercices python](../entrainement_autonomie.md)
 
 !!! tip "Thème en cours d'étude :"
-    - [Vocabulaire pour la POO :heart:](Theme_1_POO/sommaire.md)
     - [Projet n°1 - Balatro](Theme_1_POO/projet_1.md)
     - [TNSI_2.1_TD_piles_files](https://capytale2.ac-paris.fr/web/c/0fd7-12503545/mln){:target ="_blank"}
+    - [TNSI_2.2_Tours_Hanoï](https://capytale2.ac-paris.fr/web/c/7bf0-11587178/mln){:target ="_blank"}
     
     
 ___

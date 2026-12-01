@@ -76,6 +76,7 @@ nav:
           - Exercices: premiere/Theme_3_types_construits/exercices.md
       - Thème 4 - Constructions élémentaires:
           - Cours - Conditions If, Else : premiere/Theme_4_Constructions_elementaires/conditions.md
+          - Cours - Boucles For : premiere/Theme_4_Constructions_elementaires/boucle_for.md
           - Exercices: premiere/Theme_4_Constructions_elementaires/exercices.md
           - Mini-projet: premiere/Theme_4_Constructions_elementaires/mini_projet.md
       - Thème 5 - Architecture Materielle:

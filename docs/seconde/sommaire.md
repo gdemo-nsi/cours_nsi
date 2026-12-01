@@ -5,8 +5,9 @@ Progression annuel : [Thèmes de l'année](https://docs.google.com/presentation/
 ___
 
 !!! tip "Thèmes en cours d'étude :"
-    - [Cours Internet](Theme_1_Internet/cours.md)
     - [Activité 3 : lien vers activité Capytale : SNT_1.3_Filius](https://capytale2.ac-paris.fr/web/c/5e51-12411966/mln){:target="_blank"}
+    - [Activité 2.1 : SNT_2.1_Introduction_web](https://capytale2.ac-paris.fr/web/c/6ad2-12713759/mln){:target="_blank"}
+    - [Activité 2.2 : SNT_2.2_Les_couches_du_web](https://capytale2.ac-paris.fr/web/c/e4c3-13097758/mln){:target="_blank"}
 
 !!! note "Thèmes SNT"
     | N° | Thème |
