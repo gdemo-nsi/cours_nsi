@@ -10,7 +10,7 @@
 !!! example "Comprendre l'indentation :heart:"
     En python, **l'indentation** est crutiale. Elle est défini par une tabulation (ou 4 espaces).  ![tab](data/tab.png){: .right width=15%}  
 
-    L'indentation permet de *'séparer'* le code en **bloc d'éxecution**. Peut être que vous vous souvenez de scratch : ![scratch](data/scratch.png){: .right width="30%"}  
+    L'indentation permet de *'séparer'* le code en **bloc d'éxecution**. Peut être que vous vous souvenez de scratch : ![scratch](data/ifScratch.png){: .right width="30%"}  
 
     ___ 
     Voici un outil pour comprendre l'importance des indentations en python :  

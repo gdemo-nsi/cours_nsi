@@ -256,53 +256,20 @@ Par défaut, `range()` compte à partir de 0 :heart:
 
 
 
-!!! example "Exercice 2"
+!!! example "Exercice 2 - range.py"
+
+    :writing_hand: Créez un nouveau dossier dans vos `Documents` &rarr; T4_constructions_elementaires.  
+    :writing_hand: Créez un nouveau fichier dans le dossier `range.py`
     
-    Faire afficher les séries de nombres suivantes.
-    
-    On utilisera la syntaxe ```print(k)```  pour afficher les nombres horizontalement.
+    :writing_hand: Faire afficher les séries de nombres suivantes :
 
     A. ```0 1 2 3 4 5``` 
 
-
-    ??? success "Correction" 
-        ```python linenums='1'
-        for k in range(6):
-            print(k)
-        ``` 
-
-
-
     B. ```10 11 12 13 14 15 ``` 
-
-
-    ??? success "Correction" 
-        ```python linenums='1'
-        for k in range(10,16):
-            print(k)
-        ```        
-
 
     c. ```3 6 9 12 ``` 
 
-
-    ??? success "Correction" 
-        ```python linenums='1'
-        for k in range(3,13,3):
-            print(k)
-        ```
-
-
-
-
     D. ```10 9 8 7 6 5 4 3 2 1 0  ``` :heart:
-
-
-    ??? success "Correction :heart:" 
-        ```python linenums='1'
-        for k in range(10,-1,-1):
-            print(k)
-        ```        
 
 <!--
 ## 5. Une situation classique : la double boucle
