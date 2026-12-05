@@ -7,11 +7,13 @@
 
 ### 1.1 Activité du masque jetable
 
+✍️ [Activité : Rappel porte logique](https://capytale2.ac-paris.fr/web/c/7b46-13394442/mln){:target="_blank}
+
 !!! note "Rappel XOR (première NSI)"
 
     XOR : ou exclusif
 
-    `x ^ y = (x & ~y) | (~x & y)`
+    `x ^ y = (x & ~y) | (~x & y)` (traduction : `x XOR y = (x AND non y) OR (non x AND y)` )
 
     !!! abstract "Table de vérité de XOR :heart:"
         |`x`| `y` | `x ^ y`|
@@ -26,7 +28,7 @@
     Si `x` est un **message** et `y` une **clé de chiffrage**, alors `x ^ y` est le message chiffré. 
     Mais en refaisant un XOR du message chiffré avec la clé `y`, on retrouve donc le message `x` initial.
 
-!!! example "Exercice"
+!!! example "Exercice 1"
     === "Énoncé"
         On considère la variable suivante :
 
@@ -45,7 +47,7 @@
         >>> "la nsi c'est trop cool"
         ```  
 
-        > [Lien vers l'activité 3.1 : cryptage XOR](https://capytale2.ac-paris.fr/web/c/eb9f-13233960/mln){:target="_blank"}
+        > ✍️ [Lien vers l'activité 3.1 : cryptage XOR](https://capytale2.ac-paris.fr/web/c/eb9f-13233960/mln){:target="_blank"}
 
     === "Aide"
         - Le ```XOR``` compare bit à bit la valeur binaire des nombres :
@@ -73,8 +75,6 @@
 !!! tip "Vidéo illustrée pour les chiffrements symétrique / asymétrique"
     [Comprendre le chiffrement SSL / TLS avec des emojis](https://youtu.be/7W7WPMX7arI?si=YhLPSArdB861qru6&t=60){:target="_blank"}  ---> jusqu'à 6:28
 
-La suite bientôt... :p
-
 <!--
 
 ### 1.2 Principe du chiffrement symétrique
@@ -95,7 +95,7 @@ La clé est un renseignement permettant de chiffrer ou déchiffrer un message. C
 
 - un nombre (dans un simple décalage des lettres de l'alphabet, comme [le chiffre de César](https://fr.wikipedia.org/wiki/Chiffrement_par_d%C3%A9calage){. target="_blank"})
 - une phrase (dans la méthode du [masque jetable](https://fr.wikipedia.org/wiki/Masque_jetable){. target="_blank"})
-- une image (imaginez un chiffrement où on effectue un XOR par les pixels d'une image, comme dans [cette énigme](https://github.com/glassus/nsi/blob/master/Premiere/DM/DM1/enonce.md){. target="_blank"})
+- une image (imaginez un chiffrement où on effectue un XOR sur chaque pixels d'une image.)
 
 Un chiffrement est dit symétrique lorsque la connaissance de la clé ayant servi au chiffrement permet de déchiffrer le message. Par exemple, Alice chiffre son message en décalant les lettres de 3 rangs vers la droite dans l'alphabet, Bob saura qu'il doit les décaler de 3 rangs vers la gauche pour retrouver le message initial.
 

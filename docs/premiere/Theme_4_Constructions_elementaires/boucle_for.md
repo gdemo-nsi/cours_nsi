@@ -25,7 +25,7 @@ La principale caractéristique d'un ordinateur est d'exceller dans les opératio
 
 Comme le dirait Gérard Baste, professeur au Collège de France :
 
-> "La plus grand qualité d'un informaticien, est sa paresse."
+> "La plus grand qualité d'un informaticien est sa paresse."
 >
 > -- <cite>G. Baste</cite>
 
