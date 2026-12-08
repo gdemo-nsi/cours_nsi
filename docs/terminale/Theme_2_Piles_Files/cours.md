@@ -649,7 +649,7 @@ L'idée est la suivante : on crée une pile d'entrée et une pile de sortie.
 
     Lien vers l'activité noté : [TNSI_T2_exercice_6](https://capytale2.ac-paris.fr/web/c/3686-13159625/mln){: target="_blank"}
 
-<!--
+
     ??? success "Correction"
         ```python linenums='1'
 
@@ -688,5 +688,5 @@ L'idée est la suivante : on crée une pile d'entrée et une pile de sortie.
         >>> f.defile()
         5
         ```
---> 
+
 
