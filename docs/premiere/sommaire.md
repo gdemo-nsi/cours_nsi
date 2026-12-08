@@ -8,8 +8,8 @@ Progression annuel : &rarr; [Thèmes de l'année](progression_prem.md)
 <!--&rarr; [Lien vers ordre de passage ](https://docs.google.com/spreadsheets/d/1Zw8ExMJ7VGeOpkh9FcD2wdSFKX-o3I1kvgfNcr00cUg/edit?usp=sharing){: target="_blank"} -->
 
 !!! tip "Thèmes en cours d'étude :"
-    - [La ressourcerie - PyAlgo](https://pyalgo.forge.apps.education.fr/index.html){: target="_blank"}
-    - [Activité 3.1 : Rappels sur les variables](https://capytale2.ac-paris.fr/web/c/74e9-12869043/mln){: target="_blank"}
+    - [Mini-projet 1 (noté)](mini_projet.md) :star:
+    - [Activité 4.2 : 1NSI_4.2_Boucles_for](https://capytale2.ac-paris.fr/web/c/a0ac-13408994/mln){: target="_blank"}
     - [T4 - Boucles for](Theme_4_Constructions_elementaires/boucle_for.md)
 ___
 
