@@ -70,8 +70,8 @@ Les balises `<h1>`, `<h2>`, `<h3>` permettent d'écrire des titres : `<h1>` est 
 ```
 
 ✍️ Dans la balise `<body>` de `index.html`, ajoutez :  
-- 1 titre : `Les langages étudiés en SNT`  
-- 3 sous-titres : `Le python`, `Le HTML`, `Le CSS`  
+  - 1 titre : `Les langages étudiés en SNT`  
+  - 3 sous-titres : `Le python`, `Le HTML`, `Le CSS`  
 
 ---
 
@@ -82,7 +82,6 @@ La balise `<p>Votre texte ici</p>` ajoute un **paragraphe** de texte.
 <u>Exemple :</u>
 
 ```html
-<h2>Le chat</h2>
 <p>Le chat est un animal domestique.</p>
 ```
 
@@ -95,13 +94,13 @@ La balise `<p>Votre texte ici</p>` ajoute un **paragraphe** de texte.
 *Résultat attendu :* la page doit s'afficher dans cet ordre :
 
 ```
-Les langages étudiés en SNT        (titre)
-  Le python                        (sous-titre)
-    On fait du python pour ...     (paragraphe)
-  Le HTML                          (sous-titre)
-    Le HTML (HyperText ...         (paragraphe)
-  Le CSS                           (sous-titre)
-    Le CSS (Cascading ...          (paragraphe)
+Les langages étudiés en SNT        (titre <h1>)
+  Le python                        (sous-titre <h2>)
+    On fait du python pour ...     (paragraphe <p>)
+  Le HTML                          (sous-titre <h2>)
+    Le HTML (HyperText ...         (paragraphe <p>)
+  Le CSS                           (sous-titre <h2>)
+    Le CSS (Cascading ...          (paragraphe <p>)
 ```
 
 ![ex3](data/ex3.png){: .center width=70%}
@@ -126,7 +125,7 @@ Le web est un **ensemble de pages reliées entre elles** par des **liens hyperte
 - `href="..."` : l'**adresse** de la page vers laquelle le lien renvoie (toujours entre guillemets) ;
 - `Aller sur Wikipédia` : le **texte cliquable**.
 
-!!! tip "**<font color="navy">Une image</font> :heart: **"
+!!! tip "**<font color="crimson">Une image</font> :heart:**"
 
     La balise `<img>` insère une image. Elle n'a pas de balise fermante.
 
@@ -136,7 +135,7 @@ Le web est un **ensemble de pages reliées entre elles** par des **liens hyperte
 <img src="https://liens_vers_image_de_chat.png" alt="Un chat" width="200">
 ```
 
-- `src` : l'adresse de l'image, soit son adresse sur Internet (clic droit sur l'image → *Copier l'adresse de l'image*), soit le nom d'un fichier que vous avez importé dans l'éditeur (m'appeler pour que je vous montre)
+- `src` : l'adresse de l'image, soit son adresse sur Internet (clic droit sur l'image → **Copier l'adresse de l'image**), soit le nom d'un fichier que vous avez importé dans l'éditeur (m'appeler pour que je vous montre).
 - `alt` : un texte qui décrit l'image (utile si elle ne s'affiche pas)
 - `width` : la **largeur** de l'image en pixels (`height` pour la **hauteur**)
 
@@ -144,7 +143,7 @@ Le web est un **ensemble de pages reliées entre elles** par des **liens hyperte
 
 ### <font color="gold">Exercice 4 — Un lien vers une documentation (facile - moyen)</font>
 
-✍️ Dans `index.html`, ajoutez **sous le paragraphe sur le HTML** un lien vers une **documentation du langage HTML**, que vous trouverez en faisant des recherches en ligne.
+✍️ Toujours dans  `<body>`, ajoutez **sous le paragraphe sur le HTML** un lien vers **wikipedia** *(comme l'exemple)*.
 
 ---
 
