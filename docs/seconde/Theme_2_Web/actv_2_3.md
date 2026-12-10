@@ -23,12 +23,6 @@ L'interface présente :
 Une page web est écrite avec des **balises**. Une balise s'ouvre avec `<balise>` et se ferme avec `</balise>`.  
 Le contenu se place **entre les deux**.
 
-<u>Exemple :</u> pour afficher un paragraphe, on écrit :
-
-```html
-<p>Bonjour tout le monde</p>
-```
-
 Toute page HTML a la même structure (l'en-tête):
 
 ```html
@@ -54,7 +48,7 @@ Toute page HTML a la même structure (l'en-tête):
 
 La balise `<title>Titre de la page</title>` donne un titre à la page : il s'affiche dans l'**onglet** du navigateur.
 
-✍️ Dans `index.html`, modifiez le titre de la page pour qu'il devienne : `Site de prenom_nom_classe` (en remplaçant `prenom_nom_classe` par vos nom et prénom).
+✍️ Modifiez le titre de la page pour qu'il devienne : `Site de prenom_nom_classe` (en remplaçant `prenom_nom_classe` par vos nom et prénom 🤡).
 
 ---
 
@@ -69,9 +63,12 @@ Les balises `<h1>`, `<h2>`, `<h3>` permettent d'écrire des titres : `<h1>` est 
 <h2>Le chat</h2>
 ```
 
-✍️ Dans la balise `<body>` de `index.html`, ajoutez :  
-  - 1 titre : `Les langages étudiés en SNT`  
-  - 3 sous-titres : `Le python`, `Le HTML`, `Le CSS`  
+✍️ Entre <body> et </body>, ajoutez :  
+  - 1 titre : <h1>`Les langages étudiés en SNT` </h1>
+  - 3 sous-titres : 
+    - <h2>`Le python`</h2>
+    - <h2>`Le HTML`</h2>
+    - <h2>`Le CSS`</h2>  
 
 ---
 
@@ -91,17 +88,6 @@ La balise `<p>Votre texte ici</p>` ajoute un **paragraphe** de texte.
 2. Pour le HTML : « Le HTML (HyperText Markup Language) est le langage dans lequel sont écrites les pages web. »
 3. Pour le CSS : « Le CSS (Cascading Style Sheets) est le langage qui permet de modifier l'esthétique d'une page web. On dit souvent que le HTML s'occupe du fond, tandis que le CSS s'occupe de la forme. »
 
-*Résultat attendu :* la page doit s'afficher dans cet ordre :
-
-```
-Les langages étudiés en SNT        (titre <h1>)
-  Le python                        (sous-titre <h2>)
-    On fait du python pour ...     (paragraphe <p>)
-  Le HTML                          (sous-titre <h2>)
-    Le HTML (HyperText ...         (paragraphe <p>)
-  Le CSS                           (sous-titre <h2>)
-    Le CSS (Cascading ...          (paragraphe <p>)
-```
 
 ![ex3](data/ex3.png){: .center width=70%}
 
@@ -132,7 +118,7 @@ Le web est un **ensemble de pages reliées entre elles** par des **liens hyperte
 <u>Exemple :</u>
 
 ```html
-<img src="https://liens_vers_image_de_chat.png" alt="Un chat" width="200">
+<img src="https://liens_vers_image_de_chat.png" alt="Un chat" width="200"> <!-- REMPLACER LE LIEN PAR L'ADRESSE DE L'IMAGE -->
 ```
 
 - `src` : l'adresse de l'image, soit son adresse sur Internet (clic droit sur l'image → **Copier l'adresse de l'image**), soit le nom d'un fichier que vous avez importé dans l'éditeur (m'appeler pour que je vous montre).
@@ -275,7 +261,7 @@ h1 {
 
 ### <font color="gold">Exercice 9 — Une citation (facile - moyen)</font>
 
-✍️ Dans `index.html`, **sous le titre `<h1>`**, ajoutez deux nouveaux paragraphes :
+✍️ **Sous le titre `<h1>`**, ajoutez deux nouveaux paragraphes :
 
 1. un paragraphe de classe `citation`, qui contient :
    « Everybody should learn how to program, because it teaches you how to think by yourself. »
