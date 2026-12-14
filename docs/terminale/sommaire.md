@@ -5,8 +5,8 @@ Fiche 📜 entrainement autonomie : [Fiche liste exercices python](../entraineme
 
 !!! tip "Thème en cours d'étude :"
     - [Projet n°1 - Balatro](Theme_1_POO/projet_1.md)
-    - [TNSI_2.1_TD_piles_files](https://capytale2.ac-paris.fr/web/c/0fd7-12503545/mln){:target ="_blank"}
-    - [TNSI_2.2_Tours_Hanoï](https://capytale2.ac-paris.fr/web/c/7bf0-11587178/mln){:target ="_blank"}
+    - [Theme 3 - Cryptographie](Theme_3_Securisation_des_communications/cours.md)
+    - [Activité 3.1 : Cryptographie](https://capytale2.ac-paris.fr/web/c/62ed-13232064/mln){: target="_blank"}
     
     
 ___
@@ -16,7 +16,7 @@ ___
     |---|-------|
     | 0 | [Révision python](Theme_0_Revisions_python/sommaire.md) |
     | 1 | [Paradigmes (POO)](Theme_1_POO/sommaire.md) |
-    | 2 | [Stuctures de données avancées (Piles & Files)](Theme_2_Piles_Files/sommaire.md) |
+    | 2 | [Stuctures de données avancées (Piles & Files)](Theme_2_Piles_Files/cours.md) |
     | 3 | [Sécurisation des communications](Theme_3_Securisation_des_communications/cours.md) |
     | 4 | [Langages et progammation avancée (Récursivité)](Theme_4_Nom_du_theme/sommaire.md) |
     | 5 | [Algorithmes sur structures (Théorie des graphes)](Theme_5_Nom_du_theme/sommaire.md) |

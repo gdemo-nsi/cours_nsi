@@ -9,8 +9,8 @@ Progression annuel : &rarr; [Thèmes de l'année](progression_prem.md)
 
 !!! tip "Thèmes en cours d'étude :"
     - [Mini-projet 1 (noté)](mini_projet.md) :star:
-    - [Activité 4.2 : 1NSI_4.2_Boucles_for](https://capytale2.ac-paris.fr/web/c/a0ac-13408994/mln){: target="_blank"}
-    - [T4 - Boucles for](Theme_4_Constructions_elementaires/boucle_for.md)
+    - [Activité 4.3 : 1NSI_4.3_Boucles_while](https://capytale2.ac-paris.fr/web/c/51b9-13445141/mln){: target="_blank"}
+    - [T4 - Boucles while](Theme_4_Constructions_elementaires/boucle_while.md)
 ___
 
 !!! note "Thèmes 1NSI"
