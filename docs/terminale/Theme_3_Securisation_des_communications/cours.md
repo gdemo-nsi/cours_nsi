@@ -361,6 +361,9 @@ Le transmission par protocole ```http``` de données chiffrées au préalable av
 
     Le principal avantage du chiffrement asymétrique est qu'il permet d'échanger des informations sans avoir à transmettre secrètement la clé de déchiffrement
 
+![chiff sys](data/sysm.png)
+
+![chiff asys](data/asysm.png)
 
 | Chiffrement symétrique | Chiffrement asymétrique |
 | --- | --- |

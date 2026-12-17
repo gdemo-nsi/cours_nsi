@@ -6,7 +6,7 @@ ___
 
 !!! tip "Thèmes en cours d'étude :"
     - [Activité 2.1 : SNT_2.1_Introduction_web](https://capytale2.ac-paris.fr/web/c/6ad2-12713759/mln){:target="_blank"}
-    - [Activité 2.3 : Introduction HTML/CSS](actv_2_3.md)
+    - [Activité 2.3 : Introduction HTML/CSS](Theme_2_Web/actv_2_3.md)
 
 !!! note "Thèmes SNT"
     | N° | Thème |
