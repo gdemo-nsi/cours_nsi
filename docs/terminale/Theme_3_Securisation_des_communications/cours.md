@@ -323,7 +323,7 @@ Le chiffrement symétrique, bien plus rapide, prend ensuite le relais pour l'ens
 
 
 
-### 3.2 (HP) Fonctionnement du TLS : explication du *handshake*
+### 3.2 (Hors Programme) Fonctionnement du TLS : explication du *handshake*
 
  Observons en détail le fonctionnement du protocole ```TLS```, dont le rôle est de générer de manière sécurisée une clé dont disposeront à la fois le client et le serveur, leur permettant ainsi d'appliquer un chiffrement symétrique à leurs échanges.
 
@@ -354,10 +354,10 @@ Le transmission par protocole ```http``` de données chiffrées au préalable av
 
     - **<font color="crimson">Chiffrement asymétrique</font>**
         - Deux clés différentes sont utilisées *(paire de clés)*:
-            - une clé publique
-            - une clé privée
+            - une clé publique : envoyée au destinataire.
+            - une clé privée : conservée secrétement par l'émetteur.
 
-        - Ce qui est chiffré avec l'une ne peut être déchiffré qu'avec l'autre.
+        - Ce qui est chiffré avec la clé publique, ne peut être déchiffré qu'avec la clé privée. 
 
     Le principal avantage du chiffrement asymétrique est qu'il permet d'échanger des informations sans avoir à transmettre secrètement la clé de déchiffrement
 
