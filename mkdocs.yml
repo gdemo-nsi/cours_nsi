@@ -34,6 +34,8 @@ extra_javascript:
   - javascripts/wc-ready.js
   - javascripts/gif-player.js
   - javascripts/liens.js
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
 
 nav:
@@ -108,8 +110,8 @@ nav:
       - Thème 3 - Sécurisation des communications :
           - Cours: terminale/Theme_3_Securisation_des_communications/cours.md
           - Exercices: terminale/Theme_3_Securisation_des_communications/exercices.md
-      - Thème 4:
-          - Sommaire: terminale/Theme_4_Nom_du_theme/sommaire.md
+      - Thème 4 - Recursivité :
+          - Cours: terminale/Theme_4_Recursivite/cours.md
       - Thème 5:
           - Sommaire: terminale/Theme_5_Nom_du_theme/sommaire.md
       - Thème 6:
@@ -143,6 +145,9 @@ markdown_extensions:
       alternate_style: true
   - toc:
       permalink: true
+
+  - pymdownx.arithmatex:
+      generic: true
 
 
 

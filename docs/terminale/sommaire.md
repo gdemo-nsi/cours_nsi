@@ -18,7 +18,7 @@ ___
     | 1 | [Paradigmes (POO)](Theme_1_POO/sommaire.md) |
     | 2 | [Stuctures de données avancées (Piles & Files)](Theme_2_Piles_Files/cours.md) |
     | 3 | [Sécurisation des communications](Theme_3_Securisation_des_communications/cours.md) |
-    | 4 | [Langages et progammation avancée (Récursivité)](Theme_4_Nom_du_theme/sommaire.md) |
+    | 4 | [Langages et progammation avancée (Récursivité)](Theme_4_Recursivite/cours.md) |
     | 5 | [Algorithmes sur structures (Théorie des graphes)](Theme_5_Nom_du_theme/sommaire.md) |
     | 6 | [Bases de données relationnelles (SQL)](Theme_6_Nom_du_theme/sommaire.md) |
     | 7 | [Algorithmique avancée](Theme_7_Algorithmique_avancee/sommaire.md) |

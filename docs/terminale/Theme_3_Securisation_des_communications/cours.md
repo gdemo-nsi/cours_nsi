@@ -355,7 +355,7 @@ Le transmission par protocole ```http``` de données chiffrées au préalable av
     - **<font color="crimson">Chiffrement asymétrique</font>**
         - Deux clés différentes sont utilisées *(paire de clés)*:
             - une clé publique : envoyée au destinataire.
-            - une clé privée : conservée secrétement par l'émetteur.
+            - une clé privée : conservée secrètement par l'émetteur.
 
         - Ce qui est chiffré avec la clé publique, ne peut être déchiffré qu'avec la clé privée. 
 
