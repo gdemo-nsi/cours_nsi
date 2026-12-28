@@ -62,7 +62,7 @@ Ou encore ce schéma :
 
 ## 2. Mais alors... Komen sa marche ?
 
-<font size="8">:star: **Le d'un CAS DE BASE** :star:</font>
+<font size="8">:star: **Le CAS DE BASE** :star:</font>
 
 Le **"cas de base"** sera aussi appelé **"condition d'arrêt"**, c'est une instruction qui permet de stopper l'exécution. Imaginez des escaliers que vous descendez, le sol est la "condition d'arrêt".
 

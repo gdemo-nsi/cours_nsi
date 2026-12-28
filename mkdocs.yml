@@ -112,8 +112,10 @@ nav:
           - Exercices: terminale/Theme_3_Securisation_des_communications/exercices.md
       - Thème 4 - Recursivité :
           - Cours: terminale/Theme_4_Recursivite/cours.md
-      - Thème 5:
-          - Sommaire: terminale/Theme_5_Nom_du_theme/sommaire.md
+          - Exercices: terminale/Theme_4_Recursivite/exercices.md
+      - Thème 5 - Graphes :
+          - Cours: terminale/Theme_5_Graphes/cours.md
+          - Exercices: terminale/Theme_5_Graphes/exercices.md
       - Thème 6:
           - Sommaire: terminale/Theme_6_Nom_du_theme/sommaire.md
       - Thème 7 - Algorithmique avancée:

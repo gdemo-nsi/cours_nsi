@@ -5,8 +5,10 @@ Fiche 📜 entrainement autonomie : [Fiche liste exercices python](../entraineme
 
 !!! tip "Thème en cours d'étude :"
     - [Projet n°1 - Balatro](Theme_1_POO/projet_1.md)
-    - [Theme 3 - Cryptographie](Theme_3_Securisation_des_communications/cours.md)
-    - [Activité 3.1 : Cryptographie](https://capytale2.ac-paris.fr/web/c/62ed-13232064/mln){: target="_blank"}
+    - [Exo type bac Thème 1](Theme_1_POO/type_bac.md)
+    - [Exo type bac Thème 2](Theme_2_Piles_Files/exercices.md)
+    - [Exo type bac Thème 3](Theme_3_Securisation_des_communications/exercices.md_)
+
     
     
 ___
@@ -19,7 +21,7 @@ ___
     | 2 | [Stuctures de données avancées (Piles & Files)](Theme_2_Piles_Files/cours.md) |
     | 3 | [Sécurisation des communications](Theme_3_Securisation_des_communications/cours.md) |
     | 4 | [Langages et progammation avancée (Récursivité)](Theme_4_Recursivite/cours.md) |
-    | 5 | [Algorithmes sur structures (Théorie des graphes)](Theme_5_Nom_du_theme/sommaire.md) |
+    | 5 | [Structures de données avancées 2(Graphes + Arbres)](Theme_5_Graphes/cours.md) |
     | 6 | [Bases de données relationnelles (SQL)](Theme_6_Nom_du_theme/sommaire.md) |
     | 7 | [Algorithmique avancée](Theme_7_Algorithmique_avancee/sommaire.md) |
     | 8 | [Architecture matérielle et systèmes](Theme_7_Nom_du_theme/sommaire.md) |
